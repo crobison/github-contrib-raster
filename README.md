@@ -2,8 +2,6 @@
 
 A Python script that creates commit art by spelling out "HELLO" on your GitHub contribution graph using strategically timed commits.
 
-![GitHub Contribution Graph Example](https://via.placeholder.com/800x200/0d1117/39d353?text=HELLO+spelled+out+in+contribution+squares)
-
 ## 🎨 What is this?
 
 This project transforms your GitHub contribution graph into a canvas for pixel art. By creating commits on specific dates, the script generates a clear "HELLO" message that appears on your GitHub profile's contribution heatmap.
